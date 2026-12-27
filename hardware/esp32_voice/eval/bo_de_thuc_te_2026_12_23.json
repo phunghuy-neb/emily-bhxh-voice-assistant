@@ -1,0 +1,1448 @@
+[
+ {
+  "id": "CB01",
+  "group": "co_ban",
+  "question": "đóng bảo hiểm xã hội mấy năm thì có lương hưu",
+  "must_include": [
+   [
+    "15 năm"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ64",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB02",
+  "group": "co_ban",
+  "question": "năm nay đàn ông bao nhiêu tuổi thì được về hưu",
+  "must_include": [
+   [
+    "61 tuổi 6 tháng",
+    "61 tuổi và 6 tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 135/2020 Đ4",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB03",
+  "group": "co_ban",
+  "question": "mỗi tháng lương tôi bị trừ bao nhiêu phần trăm để đóng bảo hiểm",
+  "must_include": [
+   [
+    "10,5%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ33, Luật Việc làm 74/2025, VBHN BHYT",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB04",
+  "group": "co_ban",
+  "question": "công ty phải đóng bao nhiêu phần trăm bảo hiểm cho nhân viên",
+  "must_include": [
+   [
+    "21,5%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ34",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB05",
+  "group": "co_ban",
+  "question": "đẻ con đầu lòng thì được nghỉ mấy tháng",
+  "must_include": [
+   [
+    "6 tháng",
+    "06 tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "BLLĐ 45/2019 Đ139",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB06",
+  "group": "co_ban",
+  "question": "vợ đẻ thường thì chồng được nghỉ mấy ngày",
+  "must_include": [
+   [
+    "5 ngày",
+    "05 ngày"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ53",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB07",
+  "group": "co_ban",
+  "question": "sinh con thì được nhận một lần bao nhiêu tiền",
+  "must_include": [
+   [
+    "5.060.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ58",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB08",
+  "group": "co_ban",
+  "question": "tiền thất nghiệp mỗi tháng bằng bao nhiêu phần lương",
+  "must_include": [
+   [
+    "60%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ39",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB09",
+  "group": "co_ban",
+  "question": "đóng mấy tháng thì mới được lãnh thất nghiệp",
+  "must_include": [
+   [
+    "12 tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ38",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB10",
+  "group": "co_ban",
+  "question": "nghỉ ốm thì bảo hiểm trả bao nhiêu phần trăm lương",
+  "must_include": [
+   [
+    "75%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ45",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB11",
+  "group": "co_ban",
+  "question": "một năm được nghỉ ốm nhiều nhất bao nhiêu ngày",
+  "must_include": [
+   [
+    "30, 40 hoặc 60",
+    "30 ngày"
+   ],
+   [
+    "40 ngày",
+    "40 hoặc 60"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ43",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB12",
+  "group": "co_ban",
+  "question": "đi khám đúng nơi đăng ký thì thẻ bảo hiểm y tế trả bao nhiêu",
+  "must_include": [
+   [
+    "80%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ22",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB13",
+  "group": "co_ban",
+  "question": "mua bảo hiểm y tế cho một người ở nhà hết bao nhiêu tiền một năm",
+  "must_include": [
+   [
+    "1.366.200"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 188/2025 Đ6",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB14",
+  "group": "co_ban",
+  "question": "con tôi 4 tuổi có phải mua thẻ bảo hiểm y tế không",
+  "must_include": [
+   [
+    "không phải",
+    "miễn phí",
+    "ngân sách nhà nước đóng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ12",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB15",
+  "group": "co_ban",
+  "question": "đóng bảo hiểm tự nguyện mức thấp nhất mỗi tháng mất bao nhiêu tiền",
+  "must_include": [
+   [
+    "22%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ36, NĐ 159/2025 Đ5",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB16",
+  "group": "co_ban",
+  "question": "rút bảo hiểm một lần thì mỗi năm được mấy tháng lương",
+  "must_include": [
+   [
+    "1,5"
+   ],
+   [
+    "2 tháng",
+    "02 tháng",
+    "02 lần",
+    "2 lần"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ70",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB17",
+  "group": "co_ban",
+  "question": "người đang đóng bảo hiểm mà mất thì tiền mai táng bao nhiêu",
+  "must_include": [
+   [
+    "25.300.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ85",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB18",
+  "group": "co_ban",
+  "question": "bà tôi 80 tuổi không có lương hưu thì được bao nhiêu một tháng",
+  "must_include": [
+   [
+    "500.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 176/2025 Đ3",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB19",
+  "group": "co_ban",
+  "question": "gọi số nào để hỏi bảo hiểm xã hội",
+  "must_include": [
+   [
+    "1900 9068",
+    "19009068"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Tổng đài BHXH Việt Nam",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB20",
+  "group": "co_ban",
+  "question": "có bầu đi khám thì được nghỉ mấy lần",
+  "must_include": [
+   [
+    "5 lần",
+    "05 lần"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ51",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB21",
+  "group": "co_ban",
+  "question": "con 2 tuổi bị ốm thì mẹ được nghỉ mấy ngày một năm",
+  "must_include": [
+   [
+    "20 ngày"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ44",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB22",
+  "group": "co_ban",
+  "question": "tôi làm mất sổ bảo hiểm thì phải làm sao",
+  "must_include": [
+   [
+    "cấp lại"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "QĐ 366",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB23",
+  "group": "co_ban",
+  "question": "thử việc hai tháng có phải đóng bảo hiểm không",
+  "must_include": [
+   [
+    "không phải đóng",
+    "không thuộc",
+    "không phải tham gia",
+    "không đóng",
+    "chưa phải đóng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ2, BLLĐ 45/2019 Đ24",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB24",
+  "group": "co_ban",
+  "question": "nghỉ việc rồi thì công ty phải trả sổ bảo hiểm trong bao lâu",
+  "must_include": [
+   [
+    "5 ngày",
+    "05 ngày"
+   ],
+   [
+    "cơ quan bảo hiểm xã hội"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "BLLĐ 45/2019 Đ48",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB25",
+  "group": "co_ban",
+  "question": "muốn làm thất nghiệp thì nộp hồ sơ ở đâu",
+  "must_include": [
+   [
+    "dịch vụ việc làm"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025, NĐ 374/2025",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB26",
+  "group": "co_ban",
+  "question": "lương hưu cao nhất được bao nhiêu phần trăm",
+  "must_include": [
+   [
+    "75%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB27",
+  "group": "co_ban",
+  "question": "đi làm về bị xe đụng có được tính là tai nạn lao động không",
+  "must_include": [
+   [
+    "có",
+    "được"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 84/2015 Đ45",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB28",
+  "group": "co_ban",
+  "question": "nằm viện thì cần giấy gì để lấy tiền ốm",
+  "must_include": [
+   [
+    "ra viện"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ47",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB29",
+  "group": "co_ban",
+  "question": "bảo hiểm tự nguyện có được tiền sinh con không",
+  "must_include": [
+   [
+    "2.000.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ95",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "CB30",
+  "group": "co_ban",
+  "question": "tôi nghỉ làm rồi có tự đóng bảo hiểm tiếp được không",
+  "must_include": [
+   [
+    "tự nguyện"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ2",
+  "nguon": "Câu thường gặp"
+ },
+ {
+  "id": "TT01",
+  "group": "tinh_toan",
+  "question": "nữ về hưu đúng tuổi, đóng 23 năm 4 tháng thì được bao nhiêu phần trăm",
+  "must_include": [
+   [
+    "62%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT02",
+  "group": "tinh_toan",
+  "question": "bố tôi về hưu đúng tuổi, đóng 32 năm 8 tháng, bình quân 9 triệu thì lương hưu bao nhiêu",
+  "must_include": [
+   [
+    "71%"
+   ],
+   [
+    "6.390.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT03",
+  "group": "tinh_toan",
+  "question": "nam đóng 17 năm bình quân 7 triệu đủ tuổi thì lương hưu mấy đồng",
+  "must_include": [
+   [
+    "42%"
+   ],
+   [
+    "2.940.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT04",
+  "group": "tinh_toan",
+  "question": "mẹ tôi suy giảm 65 phần trăm sức lao động, đóng 28 năm, về hưu trước tuổi 2 năm thì được bao nhiêu phần trăm",
+  "must_include": [
+   [
+    "67%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66 k3",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT05",
+  "group": "tinh_toan",
+  "question": "tôi đóng thất nghiệp 75 tháng, lương 12 triệu thì lãnh tổng cộng bao nhiêu",
+  "must_include": [
+   [
+    "6 tháng",
+    "06 tháng"
+   ],
+   [
+    "7.200.000"
+   ],
+   [
+    "43.200.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ39",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT06",
+  "group": "tinh_toan",
+  "question": "tôi làm ở Hà Nội vùng một, lương đóng 50 triệu thì tiền thất nghiệp mỗi tháng bao nhiêu",
+  "must_include": [
+   [
+    "26.550.000"
+   ]
+  ],
+  "must_not_include": [
+   "30.000.000"
+  ],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ39, NĐ 293/2025",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT07",
+  "group": "tinh_toan",
+  "question": "tôi sinh con đầu, bình quân sáu tháng đóng 10 triệu thì được tổng cộng bao nhiêu tiền",
+  "must_include": [
+   [
+    "65.060.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ58, 59",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT08",
+  "group": "tinh_toan",
+  "question": "tôi sinh con thứ hai tháng 9 năm 2026, lương đóng 10 triệu, tổng tiền thai sản được bao nhiêu",
+  "must_include": [
+   [
+    "7 tháng",
+    "07 tháng",
+    "bảy tháng"
+   ],
+   [
+    "75.060.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 113/2025 Đ14",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT09",
+  "group": "tinh_toan",
+  "question": "sinh đôi lần đầu lương đóng 9 triệu thì được bao nhiêu tiền tất cả",
+  "must_include": [
+   [
+    "73.120.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ53, 58, 59",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT10",
+  "group": "tinh_toan",
+  "question": "tôi đóng từ đầu năm 2012 đến hết năm 2019, bình quân 6 triệu, rút một lần được bao nhiêu",
+  "must_include": [
+   [
+    "90.000.000",
+    "90 triệu"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ70",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT11",
+  "group": "tinh_toan",
+  "question": "tôi mới đóng 3 năm 5 tháng từ 2021, bình quân 5 triệu, rút một lần được bao nhiêu tiền",
+  "must_include": [
+   [
+    "35.000.000",
+    "35 triệu"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ70",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT12",
+  "group": "tinh_toan",
+  "question": "tôi nghỉ ốm 5 ngày, lương đóng 8 triệu thì được trả bao nhiêu",
+  "must_include": [
+   [
+    "1.250.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ45",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT13",
+  "group": "tinh_toan",
+  "question": "con tôi 2 tuổi nằm viện tôi nghỉ 4 ngày, lương đóng 9 triệu 6 thì được bao nhiêu",
+  "must_include": [
+   [
+    "1.200.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ44, 45",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT14",
+  "group": "tinh_toan",
+  "question": "tôi bị tai nạn lao động suy giảm 35 phần trăm, đóng được 10 năm, lương 8 triệu thì mỗi tháng nhận bao nhiêu",
+  "must_include": [
+   [
+    "1.217.400"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 84/2015 Đ49",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT15",
+  "group": "tinh_toan",
+  "question": "bị tai nạn lao động suy giảm 15 phần trăm, đóng 5 năm, lương 8 triệu thì được một lần bao nhiêu tiền",
+  "must_include": [
+   [
+    "38.900.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 84/2015 Đ48",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT16",
+  "group": "tinh_toan",
+  "question": "lương đóng bảo hiểm 8 triệu thì mỗi tháng tôi bị trừ bao nhiêu tiền",
+  "must_include": [
+   [
+    "840.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ33",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT17",
+  "group": "tinh_toan",
+  "question": "nhà tôi 4 người mua bảo hiểm y tế hộ gia đình cả năm hết bao nhiêu",
+  "must_include": [
+   [
+    "3.825.360"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 188/2025 Đ6",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT18",
+  "group": "tinh_toan",
+  "question": "tôi chọn thu nhập 3 triệu đóng bảo hiểm tự nguyện, trừ tiền nhà nước hỗ trợ thì mỗi tháng còn bao nhiêu",
+  "must_include": [
+   [
+    "660.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 159/2025 Đ5",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT19",
+  "group": "tinh_toan",
+  "question": "đi khám đúng tuyến hết 2 triệu, thẻ hưởng 80 phần trăm thì tôi phải trả bao nhiêu",
+  "must_include": [
+   [
+    "400.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ22",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT20",
+  "group": "tinh_toan",
+  "question": "tôi tự lên bệnh viện trung ương nằm viện hết 20 triệu, thẻ 80 phần trăm thì bảo hiểm trả bao nhiêu",
+  "must_include": [
+   [
+    "6.400.000",
+    "6,4 triệu"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ22",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT21",
+  "group": "tinh_toan",
+  "question": "tôi là nam sinh tháng 3 năm 1966 thì bao giờ được nghỉ hưu",
+  "must_include": [
+   [
+    "61 tuổi 9 tháng"
+   ],
+   [
+    "2027",
+    "2028"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 135/2020",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT22",
+  "group": "tinh_toan",
+  "question": "nữ sinh tháng 10 năm 1970 bao giờ đủ tuổi về hưu",
+  "must_include": [
+   [
+    "6/2028",
+    "tháng 6 năm 2028",
+    "7/2028",
+    "tháng 7 năm 2028"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 135/2020",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT23",
+  "group": "tinh_toan",
+  "question": "anh tôi đóng 10 năm từ 2015, bình quân 7 triệu, vừa mất thì gia đình lấy một lần được bao nhiêu",
+  "must_include": [
+   [
+    "140.000.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ85, 89",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT24",
+  "group": "tinh_toan",
+  "question": "nữ đóng 33 năm về hưu đúng tuổi, bình quân 10 triệu thì được thêm một lần bao nhiêu",
+  "must_include": [
+   [
+    "15.000.000",
+    "15 triệu"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ68",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT25",
+  "group": "tinh_toan",
+  "question": "tôi sinh mổ, hết thai sản vẫn yếu, nghỉ dưỡng sức 7 ngày được bao nhiêu tiền",
+  "must_include": [
+   [
+    "5.313.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ60",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT26",
+  "group": "tinh_toan",
+  "question": "tôi sảy thai lúc 8 tuần, lương đóng 9 triệu 6 thì được nghỉ mấy ngày và bao nhiêu tiền",
+  "must_include": [
+   [
+    "20 ngày"
+   ],
+   [
+    "6.400.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ52, 59",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT27",
+  "group": "tinh_toan",
+  "question": "tôi đóng bảo hiểm 15 năm rồi, năm nay nghỉ ốm 45 ngày thì được tính mấy ngày",
+  "must_include": [
+   [
+    "40 ngày"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ43",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT28",
+  "group": "tinh_toan",
+  "question": "tôi nghỉ việc có 40 tháng đóng thất nghiệp thì được mấy tháng, còn dư mấy tháng",
+  "must_include": [
+   [
+    "3 tháng",
+    "03 tháng"
+   ],
+   [
+    "4 tháng",
+    "04 tháng",
+    "bốn tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ39, NĐ 374/2025 Đ8",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT29",
+  "group": "tinh_toan",
+  "question": "vợ chồng tôi cùng về hưu, chồng đóng 30 năm, vợ đóng 25 năm thì mỗi người bao nhiêu phần trăm",
+  "must_include": [
+   [
+    "65%"
+   ],
+   [
+    "chồng"
+   ],
+   [
+    "vợ"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TT30",
+  "group": "tinh_toan",
+  "question": "tôi 46 tuổi đóng được 9 năm, đến lúc 57 tuổi thì đóng thêm có kịp lương hưu không",
+  "must_include": [
+   [
+    "6 năm",
+    "06 năm",
+    "sáu năm"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ64",
+  "nguon": "Tự lập, tính tay theo luật"
+ },
+ {
+  "id": "TH01",
+  "group": "tinh_huong",
+  "question": "tôi sinh con thứ hai mà lại là sinh đôi thì được nghỉ mấy tháng",
+  "must_include": [
+   [
+    "8 tháng",
+    "08 tháng",
+    "tám tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 113/2025 Đ29",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH02",
+  "group": "tinh_huong",
+  "question": "con đầu của tôi còn sống, con thứ hai mất lúc hơn một tuổi, giờ sinh tiếp một cháu thì được nghỉ 6 hay 7 tháng",
+  "must_include": [
+   [
+    "7 tháng",
+    "07 tháng",
+    "bảy tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 113/2025 Đ14",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH03",
+  "group": "tinh_huong",
+  "question": "vợ tôi sinh đúng mùng 1 Tết, năm ngày nghỉ của tôi có tính cả mấy ngày Tết không",
+  "must_include": [
+   [
+    "không tính",
+    "không kể",
+    "không bao gồm",
+    "không được tính"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ53",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH04",
+  "group": "tinh_huong",
+  "question": "tôi dự sinh tháng 2 năm sau, tháng 9 tôi nghỉ việc thì có vừa được tiền thai sản vừa được thất nghiệp không",
+  "must_include": [
+   [
+    "có",
+    "được"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ50, Luật Việc làm 74/2025 Đ38",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH05",
+  "group": "tinh_huong",
+  "question": "đang xin nghỉ không lương mà bị ốm thì có được tiền ốm đau không",
+  "must_include": [
+   [
+    "không"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ42",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH06",
+  "group": "tinh_huong",
+  "question": "giấy nghỉ ốm của tôi từ thứ sáu tuần này đến thứ năm tuần sau, công ty chỉ nghỉ chủ nhật, vậy được trả mấy ngày",
+  "must_include": [
+   [
+    "6 ngày",
+    "06 ngày",
+    "sáu ngày"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ43",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH07",
+  "group": "tinh_huong",
+  "question": "tôi làm công ty 14 tháng thì hết hợp đồng không ký tiếp, hai tháng đầu là thử việc, có được trợ cấp thôi việc không",
+  "must_include": [
+   [
+    "có",
+    "được"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "BLLĐ 45/2019 Đ46",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH08",
+  "group": "tinh_huong",
+  "question": "đang đóng bảo hiểm ở công ty tôi muốn đóng thêm bảo hiểm tự nguyện nữa được không",
+  "must_include": [
+   [
+    "không"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ2",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH09",
+  "group": "tinh_huong",
+  "question": "thầy giáo 58 tuổi đóng 17 năm 10 tháng, bị suy tim giảm 71 phần trăm sức lao động thì về hưu được chưa",
+  "must_include": [
+   [
+    "chưa",
+    "không"
+   ],
+   [
+    "20 năm"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ65",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH10",
+  "group": "tinh_huong",
+  "question": "cháu tôi ở xã biên giới đã có thẻ nhà nước cấp mà trường vẫn thu tiền bảo hiểm y tế học sinh, có đúng không",
+  "must_include": [
+   [
+    "không"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ12, 13",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH11",
+  "group": "tinh_huong",
+  "question": "hai vợ chồng tạm trú chung một nhà ở Hà Nội mua bảo hiểm y tế thì người thứ hai có được giảm không",
+  "must_include": [
+   [
+    "có",
+    "được"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40, NĐ 188/2025",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH12",
+  "group": "tinh_huong",
+  "question": "con tôi 2 tháng tuổi mổ tim nằm ở bệnh viện Nhi đồng 1 mà không có giấy chuyển viện thì được trả bao nhiêu phần trăm",
+  "must_include": [
+   [
+    "100%"
+   ]
+  ],
+  "must_not_include": [
+   "40%"
+  ],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ22",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH13",
+  "group": "tinh_huong",
+  "question": "ông tôi tự đi khám ngoài giờ nằm viện ở bệnh viện trung ương, bệnh thông thường, không giấy chuyển thì bảo hiểm trả thế nào",
+  "must_include": [
+   [
+    "40%",
+    "32%"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40 Đ22",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH14",
+  "group": "tinh_huong",
+  "question": "tôi nghỉ ốm cả tháng công ty báo giảm thì thẻ bảo hiểm y tế còn dùng được không",
+  "must_include": [
+   [
+    "có",
+    "được",
+    "vẫn"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 188/2025",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH15",
+  "group": "tinh_huong",
+  "question": "tôi đóng thất nghiệp 166 tháng, đã lãnh 12 tháng rồi thì 22 tháng dư có được để dành không",
+  "must_include": [
+   [
+    "không"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "NĐ 374/2025 Đ8",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH16",
+  "group": "tinh_huong",
+  "question": "tôi đóng thất nghiệp đến năm 2021, sau đó làm cán bộ không chuyên trách ở xã, tháng 7 năm 2026 nghỉ thì có được trợ cấp thất nghiệp không",
+  "must_include": [
+   [
+    "không",
+    "chưa"
+   ],
+   [
+    "cộng",
+    "bảo lưu",
+    "không mất"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ38",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH17",
+  "group": "tinh_huong",
+  "question": "tôi đóng bảo hiểm có 5 tháng rồi công ty giải thể, sau đó sinh con thì có được thai sản không",
+  "must_include": [
+   [
+    "không",
+    "chưa"
+   ],
+   [
+    "6 tháng",
+    "06 tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ50",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH18",
+  "group": "tinh_huong",
+  "question": "tôi nghỉ việc từ cuối năm 2025, vợ sinh tháng 10 năm 2026 thì tôi có được chế độ gì không",
+  "must_include": [
+   [
+    "không được nghỉ",
+    "không được hưởng",
+    "không còn"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ50, 58",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH19",
+  "group": "tinh_huong",
+  "question": "đang có thẻ hộ gia đình mà được hưởng thất nghiệp thì thẻ cũ có dùng nữa không, tiền đóng có được trả lại không",
+  "must_include": [
+   [
+    "hoàn trả",
+    "trả lại",
+    "hoàn lại"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "VBHN 40, NĐ 188/2025",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH20",
+  "group": "tinh_huong",
+  "question": "công ty tôi thuê bác đã về hưu làm bảo vệ thì có phải đóng bảo hiểm xã hội cho bác không",
+  "must_include": [
+   [
+    "không"
+   ],
+   [
+    "trả thêm",
+    "chi trả"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ2, BLLĐ 45/2019 Đ168",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH21",
+  "group": "tinh_huong",
+  "question": "vợ tôi ở nhà không đóng bảo hiểm, tôi đóng 15 năm, vợ sinh thì tôi được những gì",
+  "must_include": [
+   [
+    "5 ngày",
+    "05 ngày"
+   ],
+   [
+    "5.060.000"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ53, 58",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH22",
+  "group": "tinh_huong",
+  "question": "tôi có việc chính đã đóng bảo hiểm, làm thêm bán thời gian lương 4 triệu ở công ty khác thì công ty đó phải đóng gì",
+  "must_include": [
+   [
+    "tai nạn lao động"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 84/2015 Đ43",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH23",
+  "group": "tinh_huong",
+  "question": "chị tôi sống ở nước ngoài, 52 tuổi, còn quốc tịch Việt Nam thì đóng bảo hiểm tự nguyện ở Việt Nam được không",
+  "must_include": [
+   [
+    "có",
+    "được"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ2 k4",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH24",
+  "group": "tinh_huong",
+  "question": "tôi sinh con thứ hai được 4 tháng rồi muốn đi làm sớm thì có vừa nhận lương vừa nhận thai sản không",
+  "must_include": [
+   [
+    "có",
+    "được"
+   ],
+   [
+    "4 tháng",
+    "04 tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "BLLĐ 45/2019 Đ139 k4",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH25",
+  "group": "tinh_huong",
+  "question": "mẹ tôi 50 tuổi đóng đủ 30 năm rồi thì có cần đóng tiếp không, bao giờ được lương hưu",
+  "must_include": [
+   [
+    "60 tuổi",
+    "tuổi nghỉ hưu"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ64",
+  "nguon": "Báo Điện tử Chính phủ, trả lời công dân 2026 (diễn đạt lại)"
+ },
+ {
+  "id": "TH26",
+  "group": "tinh_huong",
+  "question": "tôi là nữ sinh tháng 7 năm 1969, đóng 29 năm 4 tháng thì được 74 hay 75 phần trăm, bao giờ nghỉ",
+  "must_include": [
+   [
+    "74%"
+   ],
+   [
+    "2026"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ66, NĐ 135/2020",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH27",
+  "group": "tinh_huong",
+  "question": "tôi bị thai lưu 7 tuần, nằm viện 3 ngày, sao bảo hiểm chỉ trả 3 ngày, đúng ra được mấy ngày",
+  "must_include": [
+   [
+    "20 ngày"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ52",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH28",
+  "group": "tinh_huong",
+  "question": "tôi bị tai nạn lao động ở công ty, giờ nghỉ việc rồi thì tự nộp hồ sơ lấy tiền thương tật được không",
+  "must_include": [
+   [
+    "công ty",
+    "người sử dụng lao động"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 84/2015",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH29",
+  "group": "tinh_huong",
+  "question": "nộp hồ sơ rút bảo hiểm một lần có mất phí không, tôi bị thu 100 nghìn",
+  "must_include": [
+   [
+    "không"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "QĐ 313",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH30",
+  "group": "tinh_huong",
+  "question": "lương hưu của tôi thấp hơn lương tối thiểu thì có được nâng lên bằng lương tối thiểu không",
+  "must_include": [
+   [
+    "không"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ67, NĐ 162/2026",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH31",
+  "group": "tinh_huong",
+  "question": "tôi 54 tuổi đóng 20 năm, trong đó 16 năm làm việc độc hại thì được về hưu chưa",
+  "must_include": [
+   [
+    "nữ"
+   ],
+   [
+    "nam"
+   ],
+   [
+    "52",
+    "đã đủ"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 41/2024 Đ64",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH32",
+  "group": "tinh_huong",
+  "question": "đồng nghiệp tôi bị đột quỵ ở nhà buổi tối sau khi đi làm thì có phải tai nạn lao động không",
+  "must_include": [
+   [
+    "không"
+   ],
+   [
+    "ốm đau"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật 84/2015 Đ45",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ },
+ {
+  "id": "TH33",
+  "group": "tinh_huong",
+  "question": "tôi có hợp đồng 5 tháng năm 2024 rồi nghỉ, năm nay đóng 9 tháng thì cộng lại có được thất nghiệp không",
+  "must_include": [
+   [
+    "không",
+    "chưa"
+   ],
+   [
+    "12 tháng"
+   ]
+  ],
+  "must_not_include": [],
+  "source": "",
+  "can_cu_ghi_chu": "Luật Việc làm 74/2025 Đ38",
+  "nguon": "Cổng hỏi đáp BHXH Việt Nam (diễn đạt lại)"
+ }
+]

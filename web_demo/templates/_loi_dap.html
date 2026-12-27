@@ -1,0 +1,27 @@
+{% macro loi_dap(message) %}
+{% set refs = message|can_cu_loi_dap %}
+{% set pos = namespace(end=0) %}
+<p class="answer">{%- for ref in refs -%}
+    {%- if ref.start is defined -%}
+        {{ message.answer[pos.end:ref.start] }}<a href="#can-cu-{{ message.id }}-{{ loop.index }}" aria-haspopup="dialog">{{ message.answer[ref.start:ref.stop] }}</a>
+        {%- set pos.end = ref.stop -%}
+    {%- endif -%}
+{%- endfor -%}{{ message.answer[pos.end:] }}</p>
+{% if refs %}
+<div class="sources"><strong>Căn cứ đã dùng</strong><ul>
+    {% for ref in refs %}
+    <li>{% if ref.excerpt %}<a href="#can-cu-{{ message.id }}-{{ loop.index }}" aria-haspopup="dialog">{{ ref.source|can_cu }}{% if ref.source.diem %}, {{ ref.source.diem }}{% endif %}</a>{% else %}{{ ref.source|can_cu }}{% endif %}</li>
+    {% endfor %}
+</ul></div>
+{% endif %}
+{% for ref in refs %}
+{% if ref.excerpt %}
+<dialog id="can-cu-{{ message.id }}-{{ loop.index }}" aria-labelledby="ten-{{ message.id }}-{{ loop.index }}">
+    <h2 id="ten-{{ message.id }}-{{ loop.index }}">{{ ref.source.van_ban }}</h2>
+    <p>{{ [ref.source.dieu, ref.source.khoan, ref.source.diem]|select|join(', ') }}</p>
+    <p class="answer">{{ ref.source.noi_dung }}</p>
+    <form method="dialog"><button autofocus>Đóng</button></form>
+</dialog>
+{% endif %}
+{% endfor %}
+{% endmacro %}

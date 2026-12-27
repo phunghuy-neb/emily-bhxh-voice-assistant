@@ -1,0 +1,163 @@
+:root {
+    --nen: #f2f5f7;
+    --giay: #ffffff;
+    --muc: #14242f;
+    --mo: #51626f;
+    --vien: #d3dce2;
+    --xanh: #0a5a85;
+    --xanh-nhat: #e3eff6;
+    --dat: #146c46;
+    --canh: #855400;
+    --hong: #ad2a22;
+    --oled: #0c151c;
+    --oled-sang: #a5dcff;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    min-height: 100vh;
+    margin: 0;
+    color: var(--muc);
+    background: var(--nen);
+    font: 16px/1.5 "Be Vietnam Pro", "Segoe UI", "Ubuntu Sans", "Noto Sans", system-ui, sans-serif;
+}
+body.signed-out { display: block; }
+
+a { color: var(--xanh); text-underline-offset: 3px; }
+button, input, select { font: inherit; }
+:focus-visible { outline: 3px solid var(--xanh); outline-offset: 2px; }
+
+.skip-link { position: absolute; z-index: 2; left: 8px; top: 8px; padding: 10px; background: var(--giay); transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+
+/* Cột điều hướng */
+.sidebar { display: flex; flex-direction: column; gap: 24px; padding: 28px 16px; background: var(--giay); border-right: 1px solid var(--vien); }
+.brand { margin: 0; padding: 0 12px; font-size: 24px; font-weight: 700; line-height: 1.2; }
+.brand span { display: block; margin-top: 4px; color: var(--mo); font-size: 14px; font-weight: 400; }
+.sidebar nav { display: grid; gap: 2px; }
+.sidebar nav a { padding: 10px 12px; border-radius: 6px; color: var(--muc); text-decoration: none; }
+.sidebar nav a:hover { background: var(--nen); }
+.sidebar nav a[aria-current="page"] { background: var(--xanh-nhat); color: var(--xanh); font-weight: 600; }
+.account { margin-top: auto; padding: 16px 12px 0; border-top: 1px solid var(--vien); font-size: 14px; }
+.account p { margin: 0 0 4px; font-weight: 600; overflow-wrap: anywhere; }
+.account a, .account .link-button { display: inline-block; padding: 6px 0; }
+
+main { width: 100%; max-width: 1120px; padding: 32px 40px 64px; }
+h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; text-wrap: balance; }
+h2 { margin: 0 0 12px; font-size: 18px; line-height: 1.35; }
+main > section, main > div > section, .columns { margin-top: 36px; }
+.muted { margin: 0 0 16px; color: var(--mo); }
+.empty { margin: 0; padding: 20px 0; color: var(--mo); }
+.narrow { max-width: 520px; }
+
+/* Ô trạng thái theo màn hình OLED của robot */
+.screens { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px !important; }
+.screen { display: flex; align-items: center; gap: 24px; min-width: min(100%, 400px); padding: 18px 24px; border-radius: 10px; color: var(--oled-sang); background: var(--oled); }
+.screen svg { flex: none; width: 160px; fill: currentColor; }
+.screen h2 { margin: 0; color: #ffffff; }
+.screen p { margin: 2px 0 0; }
+.screen-off { color: #8c9ba6; }
+
+/* Số liệu */
+.numbers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border-block: 1px solid var(--vien); }
+.numbers > div { padding: 16px 20px; border-left: 1px solid var(--vien); }
+.numbers > div:first-child { padding-left: 0; border-left: 0; }
+.numbers dt { color: var(--mo); font-size: 15px; }
+.numbers dd { margin: 4px 0 0; font-size: 26px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.numbers dd.muted { font-size: 14px; font-weight: 400; line-height: 1.4; }
+.numbers .no-number { font-size: 18px; font-weight: 400; }
+
+.columns { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 40px; }
+
+/* Bảng */
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--giay); border: 1px solid var(--vien); font-size: 15px; }
+th, td { padding: 10px 14px; border-bottom: 1px solid var(--vien); text-align: left; vertical-align: top; overflow-wrap: break-word; }
+tbody tr:last-child td { border-bottom: 0; }
+th { color: var(--mo); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.number { text-align: right; font-variant-numeric: tabular-nums; }
+.nowrap { white-space: nowrap; }
+.reason { display: block; color: var(--mo); font-size: 14px; }
+
+.state { white-space: nowrap; font-weight: 600; }
+.state::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 50%; background: currentColor; }
+.state-ok { color: var(--dat); }
+.state-warn { color: var(--canh); }
+.state-bad { color: var(--hong); }
+.state-unknown { color: var(--mo); }
+
+/* Biểu mẫu */
+.row { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 16px 0 20px; }
+.stacked { display: grid; gap: 18px; justify-items: start; }
+.stacked .field { width: 100%; }
+.field { min-width: 0; }
+.grow { flex: 1 1 220px; }
+label { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 600; }
+input:not([type="hidden"]), select { width: 100%; min-height: 44px; padding: 8px 10px; color: var(--muc); background: var(--giay); border: 1px solid #8796a1; border-radius: 6px; }
+small { color: var(--mo); font-size: 14px; }
+button { min-height: 44px; padding: 8px 18px; color: #ffffff; background: var(--xanh); border: 0; border-radius: 6px; font-weight: 600; cursor: pointer; }
+button:hover { background: #08476a; }
+.link-button { min-height: 0; padding: 0; color: var(--xanh); background: none; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+.link-button:hover { background: none; }
+.inline { display: inline; margin-left: 10px; }
+#code { font-variant-numeric: tabular-nums; letter-spacing: 0.2em; }
+
+.notice { margin: 0 0 20px; padding: 12px 16px; border-radius: 6px; }
+.notice-ok { color: var(--dat); background: #e4f3ec; }
+.notice-error { color: var(--hong); background: #fbe9e7; }
+
+.pager { display: flex; gap: 20px; margin-top: 16px; }
+
+/* Một lượt hỏi */
+.turn { max-width: 78ch; padding: 24px 0; border-top: 1px solid var(--vien); scroll-margin-top: 16px; }
+.turn:target h2 { color: var(--xanh); }
+.turn h2 { margin-bottom: 6px; overflow-wrap: anywhere; }
+.turn-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 12px; color: var(--mo); font-size: 14px; }
+.answer { margin: 0 0 12px; white-space: pre-line; overflow-wrap: anywhere; }
+summary { color: var(--xanh); cursor: pointer; }
+details ul { margin: 8px 0 0; padding-left: 20px; }
+
+.signed-out main { max-width: 440px; margin: 0 auto; padding: 12vh 20px 40px; }
+
+@media (max-width: 960px) {
+    .columns { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .columns > section + section { margin-top: 36px; }
+    .numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .numbers > div { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 760px) {
+    body { display: block; }
+    .sidebar { gap: 12px; padding: 16px; border-right: 0; border-bottom: 1px solid var(--vien); }
+    .brand, .account { padding-inline: 4px; }
+    .sidebar nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+    .account { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin: 0; padding-top: 8px; }
+    main { padding: 24px 16px 48px; }
+    .table-scroll table { min-width: 720px; }
+    .grow { flex-basis: 100%; }
+    .row .field:not(.grow) { flex: 1 1 140px; }
+    .screen { min-width: 100%; gap: 16px; padding: 16px; }
+    .screen svg { width: 112px; }
+}
+
+/* Hỏi đáp và trích dẫn văn bản */
+.chat-tools, .chat-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 24px; }
+.chat-tools { margin: 16px 0 24px; }
+.chat-tools details { min-width: 0; overflow-wrap: anywhere; }
+.chat-tools ul { max-height: 14rem; overflow: auto; }
+.chat-turn, #chat-form { max-width: 56rem; padding: 20px clamp(16px, 3vw, 32px); background: var(--giay); }
+.chat-turn h2 { color: var(--xanh); }
+.chat-turn .answer, dialog .answer { font-size: clamp(18px, 1.6vw, 23px); }
+.answer { white-space: pre-wrap; }
+.sources { font-size: 15px; overflow-wrap: anywhere; }
+.sources ul { margin: 4px 0 0; padding-left: 22px; }
+dialog { width: min(48rem, calc(100% - 32px)); max-height: 80dvh; overflow: auto; padding: 24px; color: var(--muc); border: 1px solid var(--vien); border-radius: 8px; overflow-wrap: anywhere; }
+dialog::backdrop { background: rgb(20 36 47 / 65%); }
+#chat-form { margin-top: 16px; border: 1px solid var(--vien); border-radius: 6px; }
+#question { width: 100%; resize: vertical; padding: 10px 12px; border: 1px solid #8796a1; border-radius: 6px; color: var(--muc); font: inherit; }
+.chat-actions { justify-content: space-between; }
+#chat-form button:disabled { opacity: .65; cursor: wait; }
+#chat-status:empty { margin: 0; }

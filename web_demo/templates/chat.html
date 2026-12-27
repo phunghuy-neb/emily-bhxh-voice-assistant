@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "_loi_dap.html" import loi_dap %}
+{% block title %}Hỏi đáp{% endblock %}
+{% block content %}
+<h1>Hỏi đáp</h1>
+<div class="chat-tools">
+    <a href="{{ url_for('chat.page') }}">Cuộc trò chuyện mới</a>
+    <details><summary>Cuộc trò chuyện của tôi</summary>
+        {% if conversations %}
+        <ul>{% for item in conversations %}
+            <li><a href="{{ url_for('chat.page', id=item.id) }}"{% if conversation and item.id == conversation.id %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}</ul>
+        {% else %}<p class="muted">Chưa có cuộc trò chuyện.</p>{% endif %}
+    </details>
+</div>
+{% if conversation %}
+{% for message in conversation.messages %}
+<article class="turn chat-turn" id="luot-{{ message.id }}">
+    <h2>{{ message.question }}</h2>
+    {{ loi_dap(message) }}
+</article>
+{% endfor %}
+{% endif %}
+<form id="chat-form" action="{{ url_for('chat.ask') }}" method="post" data-conversation="{{ conversation.id if conversation else '' }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="question">Câu hỏi của bạn</label>
+    <textarea id="question" name="question" rows="2" aria-describedby="compose-help" required placeholder="Nhập câu hỏi về bảo hiểm xã hội…"></textarea>
+    <div class="chat-actions"><small id="compose-help">Enter để gửi · Shift+Enter để xuống dòng</small><button type="submit">Gửi</button></div>
+    <p role="status" id="chat-status"></p>
+    <p role="alert" class="notice notice-error" id="chat-error" hidden></p>
+</form>
+{% endblock %}
+{% block scripts %}<script defer src="{{ url_for('static', filename='chat.js') }}"></script>{% endblock %}
